@@ -149,26 +149,9 @@ The application provides:
 - Matched Skills
 - Missing Skills
 - Resume Recommendations
+<img width="915" height="610" alt="Screenshot 2026-07-28 174254" src="https://github.com/user-attachments/assets/d9e1ae30-f390-4417-b38b-7ce633aadad5" />
 
-Example:
 
-```
-ATS Score: 78%
-
-Matched Skills
-✔ Python
-✔ SQL
-✔ HTML
-
-Missing Skills
-✘ Docker
-✘ Kubernetes
-
-Recommendation
-Add missing skills such as Docker and Kubernetes to improve your ATS score.
-```
-
----
 
 ## 🎯 Skills Demonstrated
 
@@ -207,4 +190,4 @@ Add missing skills such as Docker and Kubernetes to improve your ATS score.
 
 ## ⭐ Support
 
-If you found this project useful, consider giving it a ⭐ on GitHub!<img width="1283" height="959" alt="Screenshot 2026-01-20 101917" src="https://github.com/user-attachments/assets/b5e16c45-0347-462e-9950-9c878d6fb737" />
+If you found this project useful, consider giving it a ⭐ on GitHub!
