@@ -87,23 +87,8 @@ ATS-Score/
 
 ## 📸 Application Screenshots
 
-### Home Page
+<img width="915" height="610" alt="Screenshot 2026-07-28 174254" src="https://github.com/user-attachments/assets/d9e1ae30-f390-4417-b38b-7ce633aadad5" />
 
-> Add screenshot here
-
-```markdown
-![Home](screenshots/home.png)
-```
-
-### Analysis Result
-
-> Add screenshot here
-
-```markdown
-![Result](screenshots/result.png)
-```
-
----
 
 ## 🚀 Installation
 
@@ -149,7 +134,6 @@ The application provides:
 - Matched Skills
 - Missing Skills
 - Resume Recommendations
-<img width="915" height="610" alt="Screenshot 2026-07-28 174254" src="https://github.com/user-attachments/assets/d9e1ae30-f390-4417-b38b-7ce633aadad5" />
 
 
 
